@@ -125,6 +125,6 @@ messages:
 
 **UniAFKZone — Giữ Chân Người Chơi & Tăng Trưởng Chỉ Số Trực Tuyến Đột Phá!**
 
-*Được phát triển bởi **hienleeone** cho hệ thống UniSky Network.*
+*Được phát triển bởi **hienleeone** cho hệ thống UniMC Network.*
 
 </div>
